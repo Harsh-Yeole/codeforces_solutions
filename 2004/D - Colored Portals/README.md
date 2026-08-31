@@ -1,0 +1,23 @@
+<h2><a href="https://codeforces.com/contest/2004/problem/D" target="_blank" rel="noopener noreferrer">2004D — Colored Portals</a></h2>
+
+| | |
+|---|---|
+| **Difficulty** | 1600 |
+| **Language** | C++17 (GCC 7-32) |
+| **Verdict** | ✅ Accepted |
+| **Problem Link** | [Codeforces 2004D](https://codeforces.com/contest/2004/problem/D) |
+
+## Topics
+`binary search` `brute force` `data structures` `graphs` `greedy` `implementation` `shortest paths`
+
+---
+
+## Problem Statement
+
+<div class="header"><div class="title">D. Colored Portals</div><div class="time-limit"><div class="property-title">time limit per test</div>2 seconds</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>There are $$$n$$$ cities located on a straight line. The cities are numbered from $$$1$$$ to $$$n$$$.</p><p>Portals are used to move between cities. There are $$$4$$$ colors of portals: blue, green, red, and yellow. Each city has portals of two different colors. You can move from city $$$i$$$ to city $$$j$$$ if they have portals of the same color (for example, you can move between a "blue-red" city and a "blue-green" city). This movement costs $$$|i-j|$$$ coins.</p><p>Your task is to answer $$$q$$$ independent queries: calculate the minimum cost to move from city $$$x$$$ to city $$$y$$$.</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains a single integer $$$t$$$ ($$$1 \le t \le 10^4$$$) — the number of test cases.</p><p>The first line of each test case contains two integers $$$n$$$ and $$$q$$$ ($$$1 \le n, q \le 2 \cdot 10^5$$$) — the number of cities and the number of queries, respectively.</p><p>The second line contains $$$n$$$ strings of the following types: <span class="tex-font-style-tt">BG</span>, <span class="tex-font-style-tt">BR</span>, <span class="tex-font-style-tt">BY</span>, <span class="tex-font-style-tt">GR</span>, <span class="tex-font-style-tt">GY</span>, or <span class="tex-font-style-tt">RY</span>; the $$$i$$$-th of them describes the portals located in the $$$i$$$-th city; the symbol <span class="tex-font-style-tt">B</span> indicates that there is a blue portal in the city, <span class="tex-font-style-tt">G</span> — green, <span class="tex-font-style-tt">R</span> — red, and <span class="tex-font-style-tt">Y</span> — yellow.</p><p>The $$$j$$$-th of the next $$$q$$$ lines contains two integers $$$x_j$$$ and $$$y_j$$$ ($$$1 \le x_j, y_j \le n$$$) — the description of the $$$j$$$-th query.</p><p>Additional constraints on the input: </p><ul> <li> the sum of $$$n$$$ over all test cases does not exceed $$$2 \cdot 10^5$$$; </li><li> the sum of $$$q$$$ over all test cases does not exceed $$$2 \cdot 10^5$$$. </li></ul></div><div class="output-specification"><div class="section-title">Output</div><p>For each query, print a single integer — the minimum cost to move from city $$$x$$$ to city $$$y$$$ (or $$$-1$$$ if it is impossible).</p></div><div class="sample-tests"><div class="section-title">Example</div><div class="sample-test"><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id0041919535991253787" id="id006143530001136306" class="input-output-copier">Copy</div></div><pre id="id0041919535991253787"><div class="test-example-line test-example-line-even test-example-line-0">2</div><div class="test-example-line test-example-line-odd test-example-line-1">4 5</div><div class="test-example-line test-example-line-odd test-example-line-1">BR BR GY GR</div><div class="test-example-line test-example-line-odd test-example-line-1">1 2</div><div class="test-example-line test-example-line-odd test-example-line-1">3 1</div><div class="test-example-line test-example-line-odd test-example-line-1">4 4</div><div class="test-example-line test-example-line-odd test-example-line-1">1 4</div><div class="test-example-line test-example-line-odd test-example-line-1">4 2</div><div class="test-example-line test-example-line-even test-example-line-2">2 1</div><div class="test-example-line test-example-line-even test-example-line-2">BG RY</div><div class="test-example-line test-example-line-even test-example-line-2">1 2</div></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id008698756032083075" id="id007629682942651431" class="input-output-copier">Copy</div></div><pre id="id008698756032083075">1
+4
+0
+3
+2
+-1
+</pre></div></div></div>
