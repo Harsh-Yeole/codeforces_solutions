@@ -1,0 +1,17 @@
+<h2><a href="https://codeforces.com/contest/372/problem/A" target="_blank" rel="noopener noreferrer">372A — Counting Kangaroos is Fun</a></h2>
+
+| | |
+|---|---|
+| **Difficulty** | 1600 |
+| **Language** | C++17 (GCC 7-32) |
+| **Verdict** | ✅ Accepted |
+| **Problem Link** | [Codeforces 372A](https://codeforces.com/contest/372/problem/A) |
+
+## Topics
+`binary search` `greedy` `sortings` `two pointers`
+
+---
+
+## Problem Statement
+
+<div class="header"><div class="title">A. Counting Kangaroos is Fun</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard" style="font-weight: bold"><div class="property-title">input</div>stdin</div><div class="output-file output-standard" style="font-weight: bold"><div class="property-title">output</div>stdout</div></div><div><p>There are <span class="tex-span"><i>n</i></span> kangaroos with pockets. Each kangaroo has a size (integer number). A kangaroo can go into another kangaroo's pocket if and only if the size of kangaroo who hold the kangaroo is at least twice as large as the size of kangaroo who is held.</p><p>Each kangaroo can hold at most one kangaroo, and the kangaroo who is held by another kangaroo cannot hold any kangaroos.</p><p>The kangaroo who is held by another kangaroo cannot be visible from outside. Please, find a plan of holding kangaroos with the minimal number of kangaroos who is visible.</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains a single integer — <span class="tex-span"><i>n</i></span> <span class="tex-span">(1 ≤ <i>n</i> ≤ 5·10<sup class="upper-index">5</sup>)</span>. Each of the next <span class="tex-span"><i>n</i></span> lines contains an integer <span class="tex-span"><i>s</i><sub class="lower-index"><i>i</i></sub></span> — the size of the <span class="tex-span"><i>i</i></span>-th kangaroo <span class="tex-span">(1 ≤ <i>s</i><sub class="lower-index"><i>i</i></sub> ≤ 10<sup class="upper-index">5</sup>)</span>.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Output a single integer — the optimal number of visible kangaroos.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id0038981488248164864" id="id008989395516117219" class="input-output-copier">Copy</div></div><pre id="id0038981488248164864">8<br>2<br>5<br>7<br>6<br>9<br>8<br>4<br>2<br></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id00782093666742098" id="id004295498539715288" class="input-output-copier">Copy</div></div><pre id="id00782093666742098">5<br></pre></div><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id00833146081529704" id="id006854619708608366" class="input-output-copier">Copy</div></div><pre id="id00833146081529704">8<br>9<br>1<br>6<br>2<br>6<br>5<br>8<br>3<br></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id007057848316856752" id="id008279368676112562" class="input-output-copier">Copy</div></div><pre id="id007057848316856752">5<br></pre></div></div></div>
