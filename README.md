@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 569 | 36 |
+| 584 | 36 |
 
 ---
 
@@ -14,17 +14,17 @@
 
 - [*special](#special) (2)
 - [2-sat](#2-sat) (2)
-- [Uncategorized](#uncategorized) (9)
-- [binary search](#binary-search) (91)
+- [Uncategorized](#uncategorized) (11)
+- [binary search](#binary-search) (95)
 - [bitmasks](#bitmasks) (42)
-- [brute force](#brute-force) (125)
+- [brute force](#brute-force) (126)
 - [chinese remainder theorem](#chinese-remainder-theorem) (1)
 - [combinatorics](#combinatorics) (32)
-- [constructive algorithms](#constructive-algorithms) (111)
-- [data structures](#data-structures) (77)
+- [constructive algorithms](#constructive-algorithms) (115)
+- [data structures](#data-structures) (81)
 - [dfs and similar](#dfs-and-similar) (38)
 - [divide and conquer](#divide-and-conquer) (4)
-- [dp](#dp) (118)
+- [dp](#dp) (122)
 - [dsu](#dsu) (13)
 - [expression parsing](#expression-parsing) (1)
 - [fft](#fft) (1)
@@ -33,21 +33,21 @@
 - [geometry](#geometry) (10)
 - [graph matchings](#graph-matchings) (4)
 - [graphs](#graphs) (31)
-- [greedy](#greedy) (293)
+- [greedy](#greedy) (301)
 - [hashing](#hashing) (7)
-- [implementation](#implementation) (129)
+- [implementation](#implementation) (132)
 - [interactive](#interactive) (4)
-- [math](#math) (240)
-- [matrices](#matrices) (3)
+- [math](#math) (245)
+- [matrices](#matrices) (4)
 - [number theory](#number-theory) (64)
 - [schedules](#schedules) (2)
 - [shortest paths](#shortest-paths) (11)
-- [sortings](#sortings) (107)
+- [sortings](#sortings) (108)
 - [string suffix structures](#string-suffix-structures) (1)
 - [strings](#strings) (45)
 - [ternary search](#ternary-search) (2)
 - [trees](#trees) (28)
-- [two pointers](#two-pointers) (63)
+- [two pointers](#two-pointers) (65)
 
 ---
 
@@ -78,6 +78,8 @@
 | 2202C1 | [Lost Civilization (Easy Version)](https://codeforces.com/contest/2202/problem/C1) | Unrated | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2202/C1%20-%20Lost%20Civilization%20(Easy%20Version)/solution.cpp) |
 | 2202C2 | [Lost Civilization (Hard Version)](https://codeforces.com/contest/2202/problem/C2) | Unrated | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2202/C2%20-%20Lost%20Civilization%20(Hard%20Version)/solution.cpp) |
 | 2220C | [Grid L](https://codeforces.com/contest/2220/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2220/C%20-%20Grid%20L/solution.cpp) |
+| 2224C | [Zhily and Bracket Swapping](https://codeforces.com/contest/2224/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2224/C%20-%20Zhily%20and%20Bracket%20Swapping/solution.cpp) |
+| 2224D | [Zhily and Barknights](https://codeforces.com/contest/2224/problem/D) | Unrated | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2224/D%20-%20Zhily%20and%20Barknights/solution.cpp) |
 
 ### binary search
 
@@ -122,6 +124,7 @@
 | 1904B | [Collecting Game](https://codeforces.com/contest/1904/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1904/B%20-%20Collecting%20Game/solution.cpp) |
 | 1907D | [Jumping Through Segments](https://codeforces.com/contest/1907/problem/D) | 1400 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1907/D%20-%20Jumping%20Through%20Segments/solution.cpp) |
 | 1927D | [Find the Different Ones!](https://codeforces.com/contest/1927/problem/D) | 1300 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1927/D%20-%20Find%20the%20Different%20Ones!/solution.cpp) |
+| 1941E | [Rudolf and k Bridges](https://codeforces.com/contest/1941/problem/E) | 1600 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1941/E%20-%20Rudolf%20and%20k%20Bridges/solution.cpp) |
 | 1946C | [Tree Cutting](https://codeforces.com/contest/1946/problem/C) | 1600 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1946/C%20-%20Tree%20Cutting/solution.cpp) |
 | 1994C | [Hungry Games](https://codeforces.com/contest/1994/problem/C) | 1600 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1994/C%20-%20Hungry%20Games/solution.cpp) |
 | 1996A | [Legs](https://codeforces.com/contest/1996/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1996/A%20-%20Legs/solution.cpp) |
@@ -174,6 +177,9 @@
 | 2203C | [Test Generator](https://codeforces.com/contest/2203/problem/C) | 1500 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2203/C%20-%20Test%20Generator/solution.cpp) |
 | 2211C1 | [Equal Multisets (Easy Version)](https://codeforces.com/contest/2211/problem/C1) | 1300 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2211/C1%20-%20Equal%20Multisets%20(Easy%20Version)/solution.cpp) |
 | 2218E | [The 67th XOR Problem](https://codeforces.com/contest/2218/problem/E) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2218/E%20-%20The%2067th%20XOR%20Problem/solution.cpp) |
+| 2227D | [Palindromex](https://codeforces.com/contest/2227/problem/D) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/D%20-%20Palindromex/solution.cpp) |
+| 2227E | [It All Went Sideways](https://codeforces.com/contest/2227/problem/E) | 1400 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/E%20-%20It%20All%20Went%20Sideways/solution.cpp) |
+| 2227F | [It Just Keeps Going Sideways](https://codeforces.com/contest/2227/problem/F) | 1700 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/F%20-%20It%20Just%20Keeps%20Going%20Sideways/solution.cpp) |
 
 ### bitmasks
 
@@ -350,6 +356,7 @@
 | 2211C1 | [Equal Multisets (Easy Version)](https://codeforces.com/contest/2211/problem/C1) | 1300 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2211/C1%20-%20Equal%20Multisets%20(Easy%20Version)/solution.cpp) |
 | 2218E | [The 67th XOR Problem](https://codeforces.com/contest/2218/problem/E) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2218/E%20-%20The%2067th%20XOR%20Problem/solution.cpp) |
 | 2222A | [A Wonderful Contest](https://codeforces.com/contest/2222/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2222/A%20-%20A%20Wonderful%20Contest/solution.cpp) |
+| 2227D | [Palindromex](https://codeforces.com/contest/2227/problem/D) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/D%20-%20Palindromex/solution.cpp) |
 | 2258B1 | [Carrot Chopdown (Easy Version)](https://codeforces.com/contest/2258/problem/B1) | Unrated | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2258/B1%20-%20Carrot%20Chopdown%20(Easy%20Version)/solution.cpp) |
 
 ### chinese remainder theorem
@@ -510,6 +517,10 @@
 | 2210A | [A Simple Sequence](https://codeforces.com/contest/2210/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2210/A%20-%20A%20Simple%20Sequence/solution.cpp) |
 | 2211B | [Mickey Mouse Constructive](https://codeforces.com/contest/2211/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2211/B%20-%20Mickey%20Mouse%20Constructive/solution.cpp) |
 | 2218F | [The 67th Tree Problem](https://codeforces.com/contest/2218/problem/F) | 1500 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2218/F%20-%20The%2067th%20Tree%20Problem/solution.cpp) |
+| 2224A | [Zhily and Array Operating](https://codeforces.com/contest/2224/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2224/A%20-%20Zhily%20and%20Array%20Operating/solution.cpp) |
+| 2224B | [Zhily and Mex and Max](https://codeforces.com/contest/2224/problem/B) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2224/B%20-%20Zhily%20and%20Mex%20and%20Max/solution.cpp) |
+| 2227C | [Snowfall](https://codeforces.com/contest/2227/problem/C) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/C%20-%20Snowfall/solution.cpp) |
+| 2227D | [Palindromex](https://codeforces.com/contest/2227/problem/D) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/D%20-%20Palindromex/solution.cpp) |
 
 ### data structures
 
@@ -559,6 +570,7 @@
 | 1917B | [Erase First or Second Letter](https://codeforces.com/contest/1917/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1917/B%20-%20Erase%20First%20or%20Second%20Letter/solution.cpp) |
 | 1919C | [Grouping Increases](https://codeforces.com/contest/1919/problem/C) | 1400 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1919/C%20-%20Grouping%20Increases/solution.cpp) |
 | 1927D | [Find the Different Ones!](https://codeforces.com/contest/1927/problem/D) | 1300 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1927/D%20-%20Find%20the%20Different%20Ones!/solution.cpp) |
+| 1941E | [Rudolf and k Bridges](https://codeforces.com/contest/1941/problem/E) | 1600 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1941/E%20-%20Rudolf%20and%20k%20Bridges/solution.cpp) |
 | 1985H1 | [Maximize the Largest Component (Easy Version)](https://codeforces.com/contest/1985/problem/H1) | 1700 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1985/H1%20-%20Maximize%20the%20Largest%20Component%20(Easy%20Version)/solution.cpp) |
 | 1996E | [Decode](https://codeforces.com/contest/1996/problem/E) | 1600 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1996/E%20-%20Decode/solution.cpp) |
 | 2000C | [Numeric String Template](https://codeforces.com/contest/2000/problem/C) | 1000 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2000/C%20-%20Numeric%20String%20Template/solution.cpp) |
@@ -592,6 +604,9 @@
 | 2171F | [Rae Taylor and Trees (hard version)](https://codeforces.com/contest/2171/problem/F) | 1600 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2171/F%20-%20Rae%20Taylor%20and%20Trees%20(hard%20version)/solution.cpp) |
 | 2193C | [Replace and Sum](https://codeforces.com/contest/2193/problem/C) | 1000 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2193/C%20-%20Replace%20and%20Sum/solution.cpp) |
 | 2210B | [Simply Sitting on Chairs](https://codeforces.com/contest/2210/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2210/B%20-%20Simply%20Sitting%20on%20Chairs/solution.cpp) |
+| 2227D | [Palindromex](https://codeforces.com/contest/2227/problem/D) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/D%20-%20Palindromex/solution.cpp) |
+| 2227E | [It All Went Sideways](https://codeforces.com/contest/2227/problem/E) | 1400 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/E%20-%20It%20All%20Went%20Sideways/solution.cpp) |
+| 2227F | [It Just Keeps Going Sideways](https://codeforces.com/contest/2227/problem/F) | 1700 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/F%20-%20It%20Just%20Keeps%20Going%20Sideways/solution.cpp) |
 
 ### dfs and similar
 
@@ -669,6 +684,7 @@
 | 1418C | [Mortal Kombat Tower](https://codeforces.com/contest/1418/problem/C) | 1500 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1418/C%20-%20Mortal%20Kombat%20Tower/solution.cpp) |
 | 1459B | [Move and Turn](https://codeforces.com/contest/1459/problem/B) | 1300 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1459/B%20-%20Move%20and%20Turn/solution.cpp) |
 | 1470A | [Strange Birthday Party](https://codeforces.com/contest/1470/problem/A) | 1300 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1470/A%20-%20Strange%20Birthday%20Party/solution.cpp) |
+| 1513C | [Add One](https://codeforces.com/contest/1513/problem/C) | 1600 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1513/C%20-%20Add%20One/solution.cpp) |
 | 1516B | [AGAGA XOOORRR](https://codeforces.com/contest/1516/problem/B) | 1500 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1516/B%20-%20AGAGA%20XOOORRR/solution.cpp) |
 | 1516C | [Baby Ehab Partitions Again](https://codeforces.com/contest/1516/problem/C) | 1700 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1516/C%20-%20Baby%20Ehab%20Partitions%20Again/solution.cpp) |
 | 1519D | [Maximum Sum of Products](https://codeforces.com/contest/1519/problem/D) | 1600 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1519/D%20-%20Maximum%20Sum%20of%20Products/solution.cpp) |
@@ -706,6 +722,7 @@
 | 1919C | [Grouping Increases](https://codeforces.com/contest/1919/problem/C) | 1400 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1919/C%20-%20Grouping%20Increases/solution.cpp) |
 | 1927D | [Find the Different Ones!](https://codeforces.com/contest/1927/problem/D) | 1300 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1927/D%20-%20Find%20the%20Different%20Ones!/solution.cpp) |
 | 1941D | [Rudolf and the Ball Game](https://codeforces.com/contest/1941/problem/D) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1941/D%20-%20Rudolf%20and%20the%20Ball%20Game/solution.cpp) |
+| 1941E | [Rudolf and k Bridges](https://codeforces.com/contest/1941/problem/E) | 1600 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1941/E%20-%20Rudolf%20and%20k%20Bridges/solution.cpp) |
 | 1946C | [Tree Cutting](https://codeforces.com/contest/1946/problem/C) | 1600 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1946/C%20-%20Tree%20Cutting/solution.cpp) |
 | 1957C | [How Does the Rook Move?](https://codeforces.com/contest/1957/problem/C) | 1600 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1957/C%20-%20How%20Does%20the%20Rook%20Move%3F/solution.cpp) |
 | 1984C1 | [Magnitude (Easy Version)](https://codeforces.com/contest/1984/problem/C1) | 1300 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1984/C1%20-%20Magnitude%20(Easy%20Version)/solution.cpp) |
@@ -766,6 +783,8 @@
 | 2211B | [Mickey Mouse Constructive](https://codeforces.com/contest/2211/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2211/B%20-%20Mickey%20Mouse%20Constructive/solution.cpp) |
 | 2222A | [A Wonderful Contest](https://codeforces.com/contest/2222/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2222/A%20-%20A%20Wonderful%20Contest/solution.cpp) |
 | 2222C | [Median Partition](https://codeforces.com/contest/2222/problem/C) | 1500 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2222/C%20-%20Median%20Partition/solution.cpp) |
+| 2227E | [It All Went Sideways](https://codeforces.com/contest/2227/problem/E) | 1400 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/E%20-%20It%20All%20Went%20Sideways/solution.cpp) |
+| 2227F | [It Just Keeps Going Sideways](https://codeforces.com/contest/2227/problem/F) | 1700 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/F%20-%20It%20Just%20Keeps%20Going%20Sideways/solution.cpp) |
 | 2244F | [Anya Loves Trees!](https://codeforces.com/contest/2244/problem/F) | 1700 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2244/F%20-%20Anya%20Loves%20Trees!/solution.cpp) |
 
 ### dsu
@@ -1175,11 +1194,19 @@
 | 2210C1 | [A Simple GCD Problem (Easy Version)](https://codeforces.com/contest/2210/problem/C1) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2210/C1%20-%20A%20Simple%20GCD%20Problem%20(Easy%20Version)/solution.cpp) |
 | 2211B | [Mickey Mouse Constructive](https://codeforces.com/contest/2211/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2211/B%20-%20Mickey%20Mouse%20Constructive/solution.cpp) |
 | 2211C1 | [Equal Multisets (Easy Version)](https://codeforces.com/contest/2211/problem/C1) | 1300 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2211/C1%20-%20Equal%20Multisets%20(Easy%20Version)/solution.cpp) |
+| 2216A | [Course Wishes](https://codeforces.com/contest/2216/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2216/A%20-%20Course%20Wishes/solution.cpp) |
+| 2216B | [THU Packing Puzzle](https://codeforces.com/contest/2216/problem/B) | 1300 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2216/B%20-%20THU%20Packing%20Puzzle/solution.cpp) |
 | 2217B | [Flip the Bit (Easy Version)](https://codeforces.com/contest/2217/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2217/B%20-%20Flip%20the%20Bit%20(Easy%20Version)/solution.cpp) |
 | 2217D | [Flip the Bit (Hard Version)](https://codeforces.com/contest/2217/problem/D) | 1900 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2217/D%20-%20Flip%20the%20Bit%20(Hard%20Version)/solution.cpp) |
 | 2220A | [Blocked](https://codeforces.com/contest/2220/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2220/A%20-%20Blocked/solution.cpp) |
 | 2220B | [OIE Excursion](https://codeforces.com/contest/2220/problem/B) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2220/B%20-%20OIE%20Excursion/solution.cpp) |
 | 2222B | [Artistic Balance Tree](https://codeforces.com/contest/2222/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2222/B%20-%20Artistic%20Balance%20Tree/solution.cpp) |
+| 2224A | [Zhily and Array Operating](https://codeforces.com/contest/2224/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2224/A%20-%20Zhily%20and%20Array%20Operating/solution.cpp) |
+| 2224B | [Zhily and Mex and Max](https://codeforces.com/contest/2224/problem/B) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2224/B%20-%20Zhily%20and%20Mex%20and%20Max/solution.cpp) |
+| 2227B | [Party Monster](https://codeforces.com/contest/2227/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/B%20-%20Party%20Monster/solution.cpp) |
+| 2227D | [Palindromex](https://codeforces.com/contest/2227/problem/D) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/D%20-%20Palindromex/solution.cpp) |
+| 2227E | [It All Went Sideways](https://codeforces.com/contest/2227/problem/E) | 1400 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/E%20-%20It%20All%20Went%20Sideways/solution.cpp) |
+| 2227F | [It Just Keeps Going Sideways](https://codeforces.com/contest/2227/problem/F) | 1700 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/F%20-%20It%20Just%20Keeps%20Going%20Sideways/solution.cpp) |
 | 2244F | [Anya Loves Trees!](https://codeforces.com/contest/2244/problem/F) | 1700 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2244/F%20-%20Anya%20Loves%20Trees!/solution.cpp) |
 
 ### hashing
@@ -1326,6 +1353,9 @@
 | 2217B | [Flip the Bit (Easy Version)](https://codeforces.com/contest/2217/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2217/B%20-%20Flip%20the%20Bit%20(Easy%20Version)/solution.cpp) |
 | 2217D | [Flip the Bit (Hard Version)](https://codeforces.com/contest/2217/problem/D) | 1900 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2217/D%20-%20Flip%20the%20Bit%20(Hard%20Version)/solution.cpp) |
 | 2218F | [The 67th Tree Problem](https://codeforces.com/contest/2218/problem/F) | 1500 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2218/F%20-%20The%2067th%20Tree%20Problem/solution.cpp) |
+| 2227A | [Koshary](https://codeforces.com/contest/2227/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/A%20-%20Koshary/solution.cpp) |
+| 2227D | [Palindromex](https://codeforces.com/contest/2227/problem/D) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/D%20-%20Palindromex/solution.cpp) |
+| 2230A | [Optimal Purchase](https://codeforces.com/contest/2230/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2230/A%20-%20Optimal%20Purchase/solution.cpp) |
 | 2245D1 | [Construct an Array (Easy Version)](https://codeforces.com/contest/2245/problem/D1) | 1700 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2245/D1%20-%20Construct%20an%20Array%20(Easy%20Version)/solution.cpp) |
 
 ### interactive
@@ -1579,6 +1609,11 @@
 | 2217D | [Flip the Bit (Hard Version)](https://codeforces.com/contest/2217/problem/D) | 1900 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2217/D%20-%20Flip%20the%20Bit%20(Hard%20Version)/solution.cpp) |
 | 2222A | [A Wonderful Contest](https://codeforces.com/contest/2222/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2222/A%20-%20A%20Wonderful%20Contest/solution.cpp) |
 | 2222C | [Median Partition](https://codeforces.com/contest/2222/problem/C) | 1500 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2222/C%20-%20Median%20Partition/solution.cpp) |
+| 2224B | [Zhily and Mex and Max](https://codeforces.com/contest/2224/problem/B) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2224/B%20-%20Zhily%20and%20Mex%20and%20Max/solution.cpp) |
+| 2227A | [Koshary](https://codeforces.com/contest/2227/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/A%20-%20Koshary/solution.cpp) |
+| 2227C | [Snowfall](https://codeforces.com/contest/2227/problem/C) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/C%20-%20Snowfall/solution.cpp) |
+| 2227F | [It Just Keeps Going Sideways](https://codeforces.com/contest/2227/problem/F) | 1700 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/F%20-%20It%20Just%20Keeps%20Going%20Sideways/solution.cpp) |
+| 2230A | [Optimal Purchase](https://codeforces.com/contest/2230/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2230/A%20-%20Optimal%20Purchase/solution.cpp) |
 | 2258A | [Odd Eraser](https://codeforces.com/contest/2258/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2258/A%20-%20Odd%20Eraser/solution.cpp) |
 | 2258B1 | [Carrot Chopdown (Easy Version)](https://codeforces.com/contest/2258/problem/B1) | Unrated | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2258/B1%20-%20Carrot%20Chopdown%20(Easy%20Version)/solution.cpp) |
 
@@ -1586,6 +1621,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1513C | [Add One](https://codeforces.com/contest/1513/problem/C) | 1600 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1513/C%20-%20Add%20One/solution.cpp) |
 | 1648A | [Weird Sum](https://codeforces.com/contest/1648/problem/A) | 1400 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1648/A%20-%20Weird%20Sum/solution.cpp) |
 | 2036D | [I Love 1543](https://codeforces.com/contest/2036/problem/D) | 1300 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2036/D%20-%20I%20Love%201543/solution.cpp) |
 | 2069B | [Set of Strangers](https://codeforces.com/contest/2069/problem/B) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2069/B%20-%20Set%20of%20Strangers/solution.cpp) |
@@ -1792,6 +1828,7 @@
 | 2208B | [Cyclists](https://codeforces.com/contest/2208/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2208/B%20-%20Cyclists/solution.cpp) |
 | 2220A | [Blocked](https://codeforces.com/contest/2220/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2220/A%20-%20Blocked/solution.cpp) |
 | 2222B | [Artistic Balance Tree](https://codeforces.com/contest/2222/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2222/B%20-%20Artistic%20Balance%20Tree/solution.cpp) |
+| 2224B | [Zhily and Mex and Max](https://codeforces.com/contest/2224/problem/B) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2224/B%20-%20Zhily%20and%20Mex%20and%20Max/solution.cpp) |
 | 2245D1 | [Construct an Array (Easy Version)](https://codeforces.com/contest/2245/problem/D1) | 1700 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2245/D1%20-%20Construct%20an%20Array%20(Easy%20Version)/solution.cpp) |
 
 ### string suffix structures
@@ -1925,6 +1962,7 @@
 | 1899C | [Yarik and Array](https://codeforces.com/contest/1899/problem/C) | 1100 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1899/C%20-%20Yarik%20and%20Array/solution.cpp) |
 | 1904B | [Collecting Game](https://codeforces.com/contest/1904/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1904/B%20-%20Collecting%20Game/solution.cpp) |
 | 1927D | [Find the Different Ones!](https://codeforces.com/contest/1927/problem/D) | 1300 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1927/D%20-%20Find%20the%20Different%20Ones!/solution.cpp) |
+| 1941E | [Rudolf and k Bridges](https://codeforces.com/contest/1941/problem/E) | 1600 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1941/E%20-%20Rudolf%20and%20k%20Bridges/solution.cpp) |
 | 1948D | [Tandem Repeats?](https://codeforces.com/contest/1948/problem/D) | 1700 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1948/D%20-%20Tandem%20Repeats%3F/solution.cpp) |
 | 1994C | [Hungry Games](https://codeforces.com/contest/1994/problem/C) | 1600 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/1994/C%20-%20Hungry%20Games/solution.cpp) |
 | 2000B | [Seating in a Bus](https://codeforces.com/contest/2000/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2000/B%20-%20Seating%20in%20a%20Bus/solution.cpp) |
@@ -1957,6 +1995,7 @@
 | 2196B | [Another Problem about Beautiful Pairs](https://codeforces.com/contest/2196/problem/B) | 1600 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2196/B%20-%20Another%20Problem%20about%20Beautiful%20Pairs/solution.cpp) |
 | 2197B | [Array and Permutation](https://codeforces.com/contest/2197/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2197/B%20-%20Array%20and%20Permutation/solution.cpp) |
 | 2211C1 | [Equal Multisets (Easy Version)](https://codeforces.com/contest/2211/problem/C1) | 1300 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2211/C1%20-%20Equal%20Multisets%20(Easy%20Version)/solution.cpp) |
+| 2227D | [Palindromex](https://codeforces.com/contest/2227/problem/D) | 1200 | [C++17 (GCC 7-32)](https://github.com/Harsh-Yeole/codeforces_solutions/blob/HEAD/2227/D%20-%20Palindromex/solution.cpp) |
 
 ---
 
